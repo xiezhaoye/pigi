@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f5f5f7">
   <title>pigi — 多个邮箱，一个窗口</title>
-  <meta name="description" content="pigi 是开源的 macOS 原生邮件客户端:多账号统一管理,一键退订、一键复制验证码,全局快捷键随时唤起面板。支持 Gmail API 和 IMAP,邮件只在你的 Mac 与邮件服务商之间传输。">
+  <meta name="description" content="pigi 是开源的 macOS 原生邮件客户端:多账号统一管理,一键退订、一键屏蔽发件人、一键复制验证码,全局快捷键随时唤起面板。支持 Gmail API 和 IMAP,邮件只在你的 Mac 与邮件服务商之间传输。">
   <link rel="canonical" href="https://pigi.xiezhaoye.site/">
   <link rel="icon" type="image/png" href="assets/logo.png?v=20261030">
   <link rel="apple-touch-icon" href="assets/logo.png?v=20261030">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="pigi — 多个邮箱，一个窗口">
-  <meta property="og:description" content="开源的 macOS 原生邮件客户端。多账号、快速退订、验证码一键复制、全局快捷键。">
+  <meta property="og:description" content="开源的 macOS 原生邮件客户端。多账号、快速退订、屏蔽发件人、验证码一键复制、全局快捷键。">
   <meta property="og:url" content="https://pigi.xiezhaoye.site/">
   <meta property="og:image" content="https://pigi.xiezhaoye.site/assets/logo.png">
   <meta name="twitter:card" content="summary">
@@ -32,7 +32,7 @@
   <section class="hero wrap" data-screen-label="产品介绍">
     <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> 开源 <span class="dot-divider">·</span> 为 macOS 原生打造 <span class="dot-divider">·</span> v{{VERSION}}</p>
     <h1>多个邮箱，<br><span><span class="hero-phrase">一个窗口，</span><span class="hero-phrase">一个快捷键。</span></span></h1>
-    <p class="hero-description">pigi 把 Gmail 和其他 IMAP 邮箱放进同一个安静的三栏窗口，支持浅色、深色与跟随系统。<br class="desktop-break">主动刷新、全部已读、退订和复制验证码，都在手边；按下 <b>⌃⌥M</b>,面板立刻出现。</p>
+    <p class="hero-description">pigi 把 Gmail 和其他 IMAP 邮箱放进同一个安静的三栏窗口，支持浅色、深色与跟随系统。<br class="desktop-break">主动刷新、全部已读、退订、屏蔽和复制验证码，都在手边；按下 <b>⌃⌥M</b>,面板立刻出现。</p>
     <div class="hero-actions"><a class="button primary" href="https://pigi-dl.xiezhaoye.site/Pigi-{{VERSION}}-macos-arm64.zip">下载 pigi {{VERSION}}</a><a class="button secondary" href="https://github.com/xiezhaoye/pigi">在 GitHub 查看源码</a></div>
     <p class="compatibility">macOS 15+ <span>·</span> Apple Silicon <span>·</span> MIT 开源</p>
     <figure class="hero-product"><button class="screenshot-button" type="button" data-preview="assets/multi-account.png" data-caption="多个账号汇总在同一条时间线(示意数据)"><img class="product-image" src="assets/multi-account.png" width="1600" height="1000" alt="pigi 主窗口:左侧列出 Gmail 与 IMAP 邮箱,中间是所有账号汇总的邮件列表,右侧是邮件内容"></button><figcaption>示意界面,邮件均为虚构数据<span>点击放大</span></figcaption></figure>
@@ -49,7 +49,7 @@
   </div></section>
 
   <section class="editing-section flip" data-screen-label="退订与验证码"><div class="wrap editing-layout">
-    <div class="editing-copy"><p class="eyebrow">02 · 退订与验证码</p><h2>退订不再翻到页脚,<br>验证码不再手抄。</h2><p>pigi 读懂邮件里的 List-Unsubscribe,有一键退订就直接发出请求并归档;没有就为你打开退订页。登录验证码会直接标在列表里,点一下复制。</p><ul class="check-list"><li>支持 RFC 8058 一键退订,发完自动归档</li><li>只对公网地址发起请求,不碰内网</li><li>验证码自动识别,列表中直接显示</li><li>复制后弹出提示,切回浏览器粘贴即可</li></ul></div>
+    <div class="editing-copy"><p class="eyebrow">02 · 退订与验证码</p><h2>退订不再翻到页脚,<br>验证码不再手抄。</h2><p>pigi 读懂邮件里的 List-Unsubscribe,有一键退订就直接发出请求并归档;没有就为你打开退订页。像日报、通知这类没有退订入口的自动邮件,可以一键「屏蔽」该发件人:新邮件自动归档,收件箱里已有的也会一起收走。登录验证码会直接标在列表里,点一下复制并标为已读。</p><ul class="check-list"><li>支持 RFC 8058 一键退订,发完自动归档</li><li>没有退订入口的日报、通知:一键屏蔽发件人,设置里可解除</li><li>只对公网地址发起退订请求,不碰内网</li><li>验证码自动识别,列表中直接显示,复制即标已读</li></ul></div>
     <figure class="annotation-figure"><button class="screenshot-button" type="button" data-preview="assets/code-unsub.png" data-caption="验证码与退订标记(示意数据)"><img src="assets/code-unsub.png" width="1600" height="1000" alt="邮件列表中的验证码和可退订标记,以及已复制验证码的提示" loading="lazy"></button><figcaption>示意数据,验证码为虚构</figcaption></figure>
   </div></section>
 
